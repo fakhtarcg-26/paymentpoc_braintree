@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/**/*.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/braintree-hosted-field-nonce.html",
+      "dest": "/public/braintree-hosted-field-nonce.html"
+    },
+    {
+      "src": "/braintree-hosted-field-transaction.html",
+      "dest": "/public/braintree-hosted-field-transaction.html"
+    },
+    {
+      "src": "/braintree-hosted-field-embedded.html",
+      "dest": "/public/braintree-hosted-field-embedded.html"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/public/$1"
+    }
+  ]
+}
